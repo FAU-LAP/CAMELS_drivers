@@ -24,6 +24,7 @@ keithley_2400==0.1.2
 keithley_6221==0.0.2
 keysight_b2912a==0.1.2
 keysight_e5270b==0.1.2
+keysight_truevolt==0.1.0
 korad_3005p==0.1.0
 lakeshore_f41==0.1.0
 leybold_c_move_1250==0.1.0
