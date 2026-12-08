@@ -30,6 +30,12 @@ keysight_b2900==0.1.0
 keysight_b2960==0.1.0
 keysight_b2980==0.1.0
 keysight_e4980==0.1.0
+keysight_e4981==0.1.0
+keysight_e4982==0.1.0
+keysight_e4990a==0.1.0
+keysight_e4991b==0.1.0
+keysight_e3631x==0.1.0
+keysight_daq970==0.1.0
 korad_3005p==0.1.0
 lakeshore_f41==0.1.0
 leybold_c_move_1250==0.1.0
