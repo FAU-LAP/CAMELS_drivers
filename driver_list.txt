@@ -44,6 +44,13 @@ keysight_n6705==0.1.0
 keysight_el30000==0.1.0
 keysight_532xx==0.1.0
 keysight_34980a==0.1.0
+keysight_infiniivision==0.1.0
+keysight_infiniium==0.1.0
+keysight_b1500==0.1.0
+keysight_34420a==0.1.0
+keysight_3441x==0.1.0
+keysight_34450a==0.1.0
+keysight_b220x==0.1.0
 korad_3005p==0.1.0
 lakeshore_f41==0.1.0
 leybold_c_move_1250==0.1.0
