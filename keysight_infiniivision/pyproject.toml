@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nomad_camels_driver_keysight_infiniivision"
+version = "0.1.0"
+description = "Experimental NOMAD-CAMELS driver for Keysight InfiniiVision X-Series oscilloscopes."
+readme = "README.md"
+requires-python = ">=3.9.6"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GNU Lesser General Public License v2 (LGPLv2)",
+]
+dependencies = ["pyvisa", "pyvisa-py"]
+
+[project.urls]
+"GitHub Page" = "https://github.com/FAU-LAP/NOMAD-CAMELS"
+"Documentation" = "https://fau-lap.github.io/NOMAD-CAMELS/"
+
+[tool.setuptools.packages.find]
+include = ["nomad_camels_driver_keysight_infiniivision*"]
